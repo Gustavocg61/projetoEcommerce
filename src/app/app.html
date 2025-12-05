@@ -1,0 +1,7 @@
+<app-header (product)="searchByProduct($event)"></app-header>
+
+@if (products) {
+    <app-main-products [products]="products"></app-main-products>
+}
+
+<router-outlet />
